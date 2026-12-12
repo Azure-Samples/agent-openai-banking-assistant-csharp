@@ -21,7 +21,7 @@
 		<PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="9.0.2" NoWarn="NU1605" />
 		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.2" />
 		<PackageReference Include="Microsoft.Extensions.Azure" Version="1.10.0" />
-		<PackageReference Include="Microsoft.Identity.Web" Version="3.8.3" />
+		<PackageReference Include="Microsoft.Identity.Web" Version="3.16.0" />
 		<PackageReference Include="Microsoft.Identity.Web.DownstreamApi" Version="3.0.0" />
 		<PackageReference Include="Microsoft.SemanticKernel.Agents.Core" Version="1.48.0" />
 		<PackageReference Include="Microsoft.SemanticKernel.Connectors.AzureOpenAI" Version="1.48.0" />
